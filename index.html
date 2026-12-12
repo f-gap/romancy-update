@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff4d6d" />
+  <title>Para a Isis 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Corações flutuando no fundo -->
+  <div id="hearts" aria-hidden="true"></div>
+
+  <!-- Tela de abertura (envelope) -->
+  <section id="intro" class="intro">
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope">💌</div>
+      <h1 class="script" id="introTitulo">Uma surpresa pra você</h1>
+      <p>Toque no envelope para abrir</p>
+      <button id="btnAbrir" class="btn">Abrir meu presente 💖</button>
+    </div>
+  </section>
+
+  <main id="site" class="site hidden">
+
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hero-pre">Para a mulher da minha vida</p>
+      <h1 class="script hero-nome" id="heroNome">Isis</h1>
+      <p class="hero-sub" id="heroSub"></p>
+      <div class="hero-heart">❤</div>
+      <p class="scroll-hint">role para baixo ↓</p>
+    </section>
+
+    <!-- CONTADOR -->
+    <section class="bloco">
+      <h2 class="script titulo">Nosso tempo juntos</h2>
+      <div class="contador" id="contador">
+        <div class="tempo"><span id="cAnos">0</span><small>anos</small></div>
+        <div class="tempo"><span id="cMeses">0</span><small>meses</small></div>
+        <div class="tempo"><span id="cDias">0</span><small>dias</small></div>
+        <div class="tempo"><span id="cHoras">0</span><small>horas</small></div>
+        <div class="tempo"><span id="cMin">0</span><small>min</small></div>
+        <div class="tempo"><span id="cSeg">0</span><small>seg</small></div>
+      </div>
+      <p class="contador-legenda">e eu escolheria você em cada um deles 💕</p>
+    </section>
+
+    <!-- MENSAGENS -->
+    <section class="bloco">
+      <h2 class="script titulo">Palavras do meu coração</h2>
+      <div id="mensagens" class="mensagens"></div>
+    </section>
+
+    <!-- GALERIA (fotos + vídeos) -->
+    <section class="bloco">
+      <h2 class="script titulo">Nossa galeria</h2>
+      <p class="subtitulo">Toque em qualquer foto ou vídeo para ver completo 📸<br />Deslize para os lados para passar</p>
+      <div id="galeria" class="galeria"></div>
+    </section>
+
+    <!-- MOTIVOS -->
+    <section class="bloco">
+      <h2 class="script titulo">Por que eu te amo</h2>
+      <ul id="motivos" class="motivos"></ul>
+    </section>
+
+    <!-- CARTA FINAL -->
+    <section class="bloco final">
+      <div class="carta">
+        <h2 class="script titulo" id="cartaTitulo">Isis,</h2>
+        <p id="cartaTexto"></p>
+        <p class="assinatura script" id="cartaAssinatura">Com todo meu amor, Gabriel</p>
+      </div>
+      <button id="btnAmor" class="btn btn-grande">Clique aqui 💘</button>
+      <p id="respostaAmor" class="resposta"></p>
+    </section>
+
+    <footer class="rodape">Feito com muito amor 💖</footer>
+  </main>
+
+  <!-- Visualizador (foto/vídeo em tela cheia) -->
+  <div id="lightbox" class="lightbox hidden">
+    <span id="lbContador" class="lb-contador"></span>
+    <button id="lbFechar" class="lb-fechar" aria-label="Fechar">✕</button>
+    <button id="lbPrev" class="lb-nav lb-prev" aria-label="Anterior">‹</button>
+    <div id="lbPalco" class="lb-palco"></div>
+    <button id="lbNext" class="lb-nav lb-next" aria-label="Próxima">›</button>
+    <p id="lbLegenda"></p>
+  </div>
+
+  <!-- Música opcional -->
+  <button id="btnMusica" class="btn-musica hidden" aria-label="Música">🎵</button>
+  <audio id="audio" loop></audio>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
