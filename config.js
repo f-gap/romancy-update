@@ -90,18 +90,19 @@ const CONFIG = {
 
   // ---------- POR QUE EU TE AMO ----------
   motivos: [
-    "Pelo jeito que você ri.",
-    "Pelo seu abraço, que é meu lugar favorito.",
-    "Porque com você tudo fica mais leve.",
-    "Pelo seu coração enorme.",
-    "Porque você me faz querer ser melhor.",
+    "Porque você é a pessoa mais linda e gotosa do mundo.",
+    "Porque você me faz ser muito feliz.",
+    "Porque você é a menina mais perfeitinha que eu ja vi.",
+    "Por que você é goidinha da minha vida.",
+    "Porque você é minha bebê.",
     "Simplesmente por ser você."
   ],
 
   // ---------- CARTA FINAL ----------
   cartaTitulo: "Minha Isis,",
   cartaTexto:
-    "Escreva aqui sua carta final. Conte o que ela significa pra você, o que você sonha pra vocês dois e o quanto você é grato por tê-la na sua vida. Pode ser longa, pode quebrar linha com \\n.",
+    "Obrigado por toda nossa história juntos meu amor, todos os momentos com você foram especiais.\n" +
+      "Você torna minha vida mais feliz e alegre e é por isso que eu te amo muito, muito obrigado por estar na minha vida bebe, te amo muito.",
   cartaAssinatura: "Com todo meu amor, Gabriel 💖",
 
   // Pergunta do botão final
